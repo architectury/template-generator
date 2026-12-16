@@ -1,5 +1,5 @@
 {
-  "latest_version": "26.3",
+  "latest_version": "26.4",
   "versions": [
     {
       "version": "1.16.5",
@@ -393,6 +393,19 @@
       "neoforge": {
         "loader_major_version": "1",
         "neoforge_major_version": "26.3.0"
+      }
+    },
+    {
+      "version": "26.4",
+      "java_version": 25,
+      "unobfuscated": true,
+      "quilt": false,
+      "architectury": {
+        "api_version": "23"
+      },
+      "neoforge": {
+        "loader_major_version": "1",
+        "neoforge_major_version": "26.4.0"
       }
     }
   ]
